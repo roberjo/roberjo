@@ -14,16 +14,7 @@
 
 I design and build **high-leverage software systems**: cloud architectures on AWS, automation that removes toil, and AI workflows that put LLMs to work inside real engineering processes. My background is enterprise cloud architecture, so the things I build are **secure, cost-aware, observable, and tested**, whether that's a serverless platform, a vulnerability-remediation pipeline, or tooling around a COBOL batch shop.
 
-### 🎯 What I Work On
-- 🤖 **AI-powered automation** - LLM agents that turn tickets into pull requests, and tooling that makes AI coding agents (Claude Code, Copilot, Gemini CLI, Codex) better at using real tools
-- 🏗️ **Cloud architecture** - Multi-region, highly available, fault-tolerant, event-driven designs on AWS
-- ⚡ **Infrastructure as Code** - Terraform, CloudFormation, AWS CDK
-- 🔄 **Serverless & edge** - Lambda, API Gateway, DynamoDB, EventBridge, Step Functions, Cloudflare Workers
-- 🧱 **Legacy modernization** - Modern tooling, observability, and dev workflows around mainframe COBOL
-- 🛠️ **DevOps & CI/CD** - GitHub Actions, Terraform Cloud, Harness, Jenkins
-- 🔒 **Security & compliance** - Zero Trust, automated security controls, SOC2/ISO27001
-- 💰 **Cost optimization** - FinOps practices, resource optimization, cost governance
-- 📊 **Observability** - CloudWatch, X-Ray, Prometheus, Grafana, ELK
+**What I work on:** AI-powered automation · event-driven AWS architecture · infrastructure as code · legacy modernization · DevOps and security
 
 ---
 
@@ -77,6 +68,14 @@ I design and build **high-leverage software systems**: cloud architectures on AW
 
 ---
 
+### ⚜️ [who-robbed-lafayette](https://github.com/roberjo/who-robbed-lafayette) · [Play it](https://roberjo.github.io/lafayette/)
+**A sarcastic 16-bit browser RPG set in LaGrange, Georgia**
+> Somebody robbed the Lafayette statue. Its companion, [lafayette-square-christmas](https://github.com/roberjo/lafayette-square-christmas), is a pixel-art town square that lives through its whole calendar ([see it](https://roberjo.github.io/lafayette-square/)).
+
+**Tech:** TypeScript · Vite
+
+---
+
 ### More projects
 
 | Project | What it is | Tech |
@@ -92,60 +91,13 @@ I design and build **high-leverage software systems**: cloud architectures on AW
 
 ## 🛠️ Technology Stack
 
-### ☁️ Cloud
-![AWS Lambda](https://img.shields.io/badge/AWS-Lambda-FF9900?style=for-the-badge&logo=aws-lambda&logoColor=white)
-![Amazon API Gateway](https://img.shields.io/badge/AWS-API%20Gateway-FF9900?style=for-the-badge&logo=amazon-api-gateway&logoColor=white)
-![Amazon DynamoDB](https://img.shields.io/badge/AWS-DynamoDB-FF9900?style=for-the-badge&logo=amazon-dynamodb&logoColor=white)
-![Amazon S3](https://img.shields.io/badge/AWS-S3-FF9900?style=for-the-badge&logo=amazon-s3&logoColor=white)
-![Amazon ECS](https://img.shields.io/badge/AWS-ECS-FF9900?style=for-the-badge&logo=amazon-ecs&logoColor=white)
-![Amazon EKS](https://img.shields.io/badge/AWS-EKS-FF9900?style=for-the-badge&logo=amazon-eks&logoColor=white)
-![Amazon CloudWatch](https://img.shields.io/badge/AWS-CloudWatch-FF9900?style=for-the-badge&logo=amazon-cloudwatch&logoColor=white)
-![AWS Organizations](https://img.shields.io/badge/AWS-Organizations-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Cloudflare Workers](https://img.shields.io/badge/Cloudflare-Workers-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
-
-### 🤖 AI & Agents
-![Claude](https://img.shields.io/badge/Anthropic-Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
-![Claude Code](https://img.shields.io/badge/Claude-Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
-![Google Gemini](https://img.shields.io/badge/Google-Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-API-412991?style=for-the-badge&logo=openai&logoColor=white)
-![GitHub Copilot](https://img.shields.io/badge/GitHub-Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white)
-
-### 🔧 DevOps & Infrastructure
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
-![AWS CDK](https://img.shields.io/badge/AWS-CDK-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub-Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
-
-### 💻 Languages & Frameworks
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
-![COBOL](https://img.shields.io/badge/COBOL-005CA5?style=for-the-badge)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-
----
-
-## 📈 Architecture Expertise
-
-<div align="center">
-
-![Architecture Expertise](images/ArchitectureExpertise_Mermaid%20Chart-2025-08-11-015334.png)
-
-</div>
-
-**Specializing in designing and implementing:**
-- **🏗️ Multi-Region Architectures** - High availability and disaster recovery
-- **⚡ Serverless Solutions** - Event-driven, auto-scaling applications
-- **🔒 Security-First Design** - Zero Trust, defense in depth
-- **💰 Cost-Optimized Solutions** - FinOps and resource optimization
-- **📊 Observability** - Comprehensive monitoring and alerting
+| | |
+|---|---|
+| **Cloud** | AWS (Lambda, API Gateway, DynamoDB, S3, ECS, EKS, CloudWatch, Organizations) · Cloudflare Workers |
+| **AI & agents** | Claude · Claude Code · Gemini · OpenAI · GitHub Copilot |
+| **DevOps** | Terraform · AWS CDK · Docker · Kubernetes · GitHub Actions · Harness · Jenkins |
+| **Languages** | Python · TypeScript · JavaScript · Rust · COBOL · C# · Bash |
+| **Frameworks** | React · Next.js · FastAPI |
 
 ---
 
@@ -162,14 +114,7 @@ More on the blog at **[roberjo.github.io](https://roberjo.github.io)**.
 
 ## 📫 Let's Connect
 
-I'm passionate about helping organizations get real leverage from cloud and AI. Whether you're looking to:
-- **🤖 Put LLMs and coding agents to work inside your engineering workflow**
-- **🏗️ Design scalable cloud architectures**
-- **🔄 Implement DevOps practices**
-- **🔒 Enhance security posture**
-- **💰 Optimize cloud costs**
-
-Let's talk.
+I help organizations get real leverage from cloud and AI. If that's what you're working on, let's talk.
 
 <div align="center">
   <a href="mailto:johnbroberts@gmail.com">
